@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d16">
+  <title>NEXORA | Insider Threat Simulation</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">N</span><span>NEXORA <small>SECURITY SIMULATION</small></span></div>
+    <div class="top-status"><span class="live-dot"></span> TRAINING ENVIRONMENT <span class="divider">|</span> <span id="clock">--:--:--</span></div>
+    <button id="presenterToggle" class="ghost-btn" title="Presenter controls (P)">PRESENTER <kbd>P</kbd></button>
+  </header>
+
+  <main id="app" class="app-shell">
+    <section class="scene active" id="scene-0">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">CYBERSECURITY INCIDENT SIMULATION / 001</p>
+          <h1>THE INSIDER<br><span>THREAT</span></h1>
+          <p class="lead">One trusted employee. One hidden condition. One incident waiting to happen.</p>
+          <div class="hero-meta"><span>CASE: NX-2049</span><span>CLASSIFICATION: TRAINING</span><span>MODE: FICTIONAL</span></div>
+          <button class="primary-btn" data-next>BEGIN SIMULATION <span>→</span></button>
+          <p class="micro-note">A fictional, self-contained browser simulation. No real accounts or files are accessed.</p>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="core-lock"><div class="lock-shackle"></div><div class="lock-body">N</div></div>
+          <div class="floating-tag tag-one">IDENTITY / ACCESS</div>
+          <div class="floating-tag tag-two">TRIGGER: CONDITIONAL</div>
+          <div class="floating-tag tag-three">THREAT: INSIDER</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-1">
+      <div class="scene-heading"><p class="eyebrow">01 / THE PEOPLE</p><h2>Inside <span>NEXORA</span></h2><p class="sublead">A workplace conflict becomes a security risk when legitimate access is abused.</p></div>
+      <div class="people-grid">
+        <article class="person-card employee-card">
+          <div class="avatar avatar-blue">AM</div><div class="role-label">JUNIOR IT EMPLOYEE</div><h3>Alex Morgan</h3><p>Technical support analyst with approved access to selected internal tools.</p>
+          <div class="person-stats"><span>EMPLOYEE ID</span><b>NX-1042</b></div><div class="person-stats"><span>ACCESS</span><b>LIMITED IT</b></div>
+        </article>
+        <article class="person-card manager-card">
+          <div class="avatar avatar-red">RH</div><div class="role-label">IT MANAGER</div><h3>Richard Hayes</h3><p>Manager who takes credit for Alex's work and recommends Alex for redundancy.</p>
+          <div class="person-stats"><span>EMPLOYEE ID</span><b>NX-0007</b></div><div class="person-stats"><span>ACCESS</span><b>MANAGER</b></div>
+        </article>
+        <article class="story-card">
+          <p class="eyebrow">BACKGROUND / INTERNAL REPORT</p>
+          <h3>A pattern of abuse</h3>
+          <ul class="story-list">
+            <li>Alex is repeatedly assigned work outside his role.</li>
+            <li>His manager takes credit for completed tasks.</li>
+            <li>Alex receives a termination notice.</li>
+            <li>He decides to misuse his legitimate access.</li>
+          </ul>
+          <div class="warning-strip">MOTIVE DOES NOT JUSTIFY SABOTAGE.</div>
+        </article>
+      </div>
+      <div class="scene-footer"><span>CASE FILE NX-2049</span><button class="primary-btn" data-next>CONTINUE TO EMPLOYEE PORTAL →</button></div>
+    </section>
+
+    <section class="scene" id="scene-2">
+      <div class="scene-heading"><p class="eyebrow">02 / LEGITIMATE ACCESS</p><h2>Employee <span>portal</span></h2><p class="sublead">This mock portal uses fictional identities. The login is a story prop, not real authentication.</p></div>
+      <div class="desktop-window">
+        <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>NEXORA IDENTITY PORTAL</span><span class="window-lock">● SECURE TRAINING MODE</span></div>
+        <div class="login-layout">
+          <div class="login-brand"><div class="big-n">N</div><h3>NEXORA</h3><p>One company. One connected workplace.</p></div>
+          <form id="loginForm" class="login-form">
+            <p class="eyebrow">EMPLOYEE SIGN-IN</p><h3>Welcome back, Alex.</h3>
+            <label>Username<input value="alex.morgan" readonly aria-label="Fictional username"></label>
+            <label>Passcode<input value="••••••••••" readonly aria-label="Masked fictional passcode"></label>
+            <button class="primary-btn full-btn" type="submit">SIGN IN TO DEMO <span>→</span></button>
+            <p class="micro-note">Demo identity: alex.morgan / no password is collected.</p>
+          </form>
+        </div>
+      </div>
+      <div class="scene-footer"><span>ACCESS GRANTED IN SIMULATION ONLY</span><button class="secondary-btn" data-next>SKIP LOGIN →</button></div>
+    </section>
+
+    <section class="scene" id="scene-3">
+      <div class="scene-heading"><p class="eyebrow">03 / THE CHANGE</p><h2>A hidden <span>modification</span></h2><p class="sublead">In real incidents, an insider may abuse legitimate permissions to alter an application, script or deployment.</p></div>
+      <div class="workstation">
+        <aside class="work-sidebar"><div class="side-brand">N<span>X</span></div><div class="side-item selected">▦ <span>Overview</span></div><div class="side-item">▤ <span>Applications</span></div><div class="side-item">♙ <span>Access reviews</span></div><div class="side-item">◈ <span>Change history</span></div><div class="side-user"><div class="mini-avatar">AM</div><span>Alex Morgan<small>IT SUPPORT</small></span></div></aside>
+        <div class="work-main">
+          <div class="work-title"><div><p class="eyebrow">APPLICATION CONTROL / CHANGE REQUEST</p><h3>Employee Access Manager</h3></div><span class="pill pill-amber">REVIEW REQUIRED</span></div>
+          <div class="config-grid">
+            <div class="config-panel"><span class="field-label">APPLICATION</span><b>Identity Access Workflow</b><span class="field-label">CHANGE AUTHOR</span><b>Alex Morgan (NX-1042)</b><span class="field-label">ENVIRONMENT</span><b>TRAINING / LOCAL ONLY</b><span class="field-label">CHANGE STATUS</span><b id="changeStatus" class="status-dormant">NO CHANGE DEPLOYED</b></div>
+            <div class="code-panel"><div class="code-head"><span>workflow-config.sim</span><span>READ-ONLY VISUAL</span></div><pre><span class="code-muted">// Fictional workflow condition</span>
+IF <span class="code-blue">manager_login_event</span>
+AND <span class="code-blue">termination_flag</span>
+THEN
+  <span class="code-red">SIMULATE INCIDENT</span>
+END IF
+
+<span class="code-muted">// No real authentication is changed.</span></pre><div class="code-foot"><span>● SIMULATED CONFIGURATION</span><span>NOT EXECUTABLE CODE</span></div></div>
+          </div>
+          <div class="change-explain"><div class="change-icon">!</div><div><b>What this represents</b><p>A malicious conditional change hidden inside a trusted workflow. The demo models the concept without showing instructions for compromising a real authentication system.</p></div></div>
+          <button id="plantButton" class="danger-btn">RECORD UNAUTHORIZED CHANGE <span>→</span></button>
+        </div>
+      </div>
+      <div class="scene-footer"><span>SIMULATED CHANGE LOG</span><button class="primary-btn" data-next>PROCEED TO TIMELINE →</button></div>
+    </section>
+
+    <section class="scene" id="scene-4">
+      <div class="scene-heading"><p class="eyebrow">04 / DORMANT PERIOD</p><h2>The quiet <span>interval</span></h2><p class="sublead">The condition has been planted in the fictional workflow. Nothing happens until both conditions are met.</p></div>
+      <div class="timeline-card">
+        <div class="timeline-top"><div><span class="field-label">INCIDENT CLOCK</span><h3 id="timelineDay">DAY 01 — CHANGE RECORDED</h3></div><div class="countdown"><span>SIMULATION TIME</span><b id="timeDisplay">00:00</b></div></div>
+        <div class="timeline-track"><div class="timeline-progress" id="timelineProgress"></div><div class="timeline-point done"><i></i><span>Change recorded</span></div><div class="timeline-point" id="pointTerm"><i></i><span>Employee terminated</span></div><div class="timeline-point" id="pointLogin"><i></i><span>Manager login</span></div><div class="timeline-point" id="pointTrigger"><i></i><span>Trigger condition</span></div></div>
+        <div class="timeline-event" id="timelineEvent"><span class="event-dot"></span><div><b>DAY 01 · 09:14</b><p>Unauthorized workflow modification recorded. Logic remains dormant.</p></div></div>
+        <div class="timeline-actions"><button id="advanceTime" class="primary-btn">ADVANCE TIME <span>→</span></button><button id="autoTimeline" class="secondary-btn">PLAY TIMELINE</button></div>
+      </div>
+      <div class="note-box"><b>Trigger logic:</b> Employee termination <strong>arms</strong> the fictional payload. The manager's next login <strong>completes</strong> the condition.</div>
+      <div class="scene-footer"><span>NO BACKGROUND PROCESS IS RUNNING</span><button class="secondary-btn" data-next>SKIP TO INCIDENT →</button></div>
+    </section>
+
+    <section class="scene" id="scene-5">
+      <div class="scene-heading"><p class="eyebrow">05 / TRIGGER EVENT</p><h2>Conditions <span>satisfied</span></h2><p class="sublead">The fictional manager signs in after Alex's termination. The two-part trigger is now complete.</p></div>
+      <div class="trigger-console">
+        <div class="trigger-header"><span class="live-dot red-dot"></span> NEXORA IDENTITY MONITOR <span class="pill pill-red">INCIDENT SIMULATION</span></div>
+        <div class="trigger-conditions"><div class="condition" id="conditionOne"><span class="condition-icon">01</span><div><b>Employee termination flag</b><small>Alex Morgan · NX-1042</small></div><span class="condition-state">PENDING</span></div><div class="condition" id="conditionTwo"><span class="condition-icon">02</span><div><b>Manager login event</b><small>Richard Hayes · NX-0007</small></div><span class="condition-state">PENDING</span></div></div>
+        <div class="trigger-result" id="triggerResult"><div class="result-symbol">⌁</div><h3>Awaiting trigger conditions</h3><p>Advance the timeline or use the presenter controls to run the incident.</p></div>
+        <button id="runTrigger" class="danger-btn">SIMULATE MANAGER LOGIN →</button>
+      </div>
+      <div class="scene-footer"><span>EVENT-DRIVEN LOGIC / SIMULATED</span><button class="primary-btn" data-next>VIEW IMPACT →</button></div>
+    </section>
+
+    <section class="scene" id="scene-6">
+      <div class="incident-banner"><div class="incident-kicker"><span class="live-dot red-dot"></span> SECURITY INCIDENT / NX-2049</div><h2>LOGIC BOMB<br><span>ACTIVATED</span></h2><p>Trigger condition satisfied. Simulated payload executed in the browser.</p></div>
+      <div class="impact-grid">
+        <div class="impact-stat"><span>AUTHENTICATION</span><b class="red-text">DISRUPTED</b><small>Manager demo session locked</small></div>
+        <div class="impact-stat"><span>PROJECT RECORDS</span><b id="deletedCount" class="red-text">0 / 6</b><small>Fictional records removed from view</small></div>
+        <div class="impact-stat"><span>BUSINESS STATUS</span><b class="red-text">DEGRADED</b><small>Operations interrupted</small></div>
+      </div>
+      <div class="file-console"><div class="file-console-head"><span>▣ NEXORA / SHARED DOCUMENTS</span><span id="fileState">BEFORE INCIDENT</span></div><div id="fileRows" class="file-rows"></div></div>
+      <div class="incident-footnote">All records shown are generated demo data. “Deletion” changes only this page's in-memory simulation state; it does not delete files from your device or GitHub.</div>
+      <div class="scene-footer"><span>IMPACT DISPLAY / SIMULATED DATA LOSS</span><button class="primary-btn" data-next>OPEN SECURITY INVESTIGATION →</button></div>
+    </section>
+
+    <section class="scene" id="scene-7">
+      <div class="scene-heading"><p class="eyebrow">06 / RESPONSE & RECOVERY</p><h2>Investigate. <span>Contain. Recover.</span></h2><p class="sublead">A real organisation must preserve evidence, contain the incident and restore trusted systems.</p></div>
+      <div class="investigation-layout">
+        <div class="investigation-main">
+          <div class="investigation-head"><span class="pill pill-red">SEV-1 / INSIDER THREAT</span><span class="field-label">INCIDENT NX-2049</span></div>
+          <h3>Initial findings</h3>
+          <div class="evidence-row"><span>01</span><div><b>Unapproved workflow change</b><small>Change record associated with Alex Morgan.</small></div><em>REVIEW</em></div>
+          <div class="evidence-row"><span>02</span><div><b>Termination event recorded</b><small>Employee status changed to terminated.</small></div><em>CONFIRMED</em></div>
+          <div class="evidence-row"><span>03</span><div><b>Manager login followed</b><small>Second trigger condition completed.</small></div><em>CONFIRMED</em></div>
+          <div class="evidence-row"><span>04</span><div><b>Simulated records unavailable</b><small>Browser demo state shows data loss.</small></div><em>IMPACT</em></div>
+        </div>
+        <aside class="response-panel"><div class="response-icon">↻</div><p class="eyebrow">RECOVERY ACTION</p><h3>Restore trusted data</h3><p>In a real incident, responders validate backups before restoring and preserve forensic evidence.</p><button id="restoreButton" class="primary-btn full-btn">RESTORE DEMO BACKUP</button><div id="restoreStatus" class="restore-status">Waiting for recovery action.</div></aside>
+      </div>
+      <div class="final-message" id="finalMessage"><b>KEY TAKEAWAY</b><p>Trust and access must be continuously governed. Insider threats are reduced through least privilege, separation of duties, code review, change monitoring, prompt offboarding and tested backups.</p></div>
+      <div class="scene-footer"><span>END OF SIMULATION</span><button id="restartButton" class="secondary-btn">RESTART PRESENTATION ↺</button></div>
+    </section>
+  </main>
+
+  <nav class="progress-nav" aria-label="Presentation progress">
+    <div class="progress-label"><span id="sceneLabel">INTRODUCTION</span><span id="sceneNumber">01 / 08</span></div>
+    <div class="progress-bar"><div id="progressFill"></div></div>
+    <div class="nav-actions"><button id="prevScene" class="nav-btn" aria-label="Previous scene">←</button><button id="nextScene" class="nav-btn" aria-label="Next scene">→</button></div>
+  </nav>
+
+  <aside id="presenterPanel" class="presenter-panel" aria-hidden="true">
+    <div class="panel-head"><div><p class="eyebrow">PRESENTER CONSOLE</p><h3>Show controls</h3></div><button id="closePresenter" class="icon-btn" aria-label="Close">×</button></div>
+    <p class="micro-note">Audience view stays clean. These controls are for the presenter.</p>
+    <button id="panelNext" class="secondary-btn full-btn">NEXT SCENE →</button>
+    <button id="panelTrigger" class="danger-btn full-btn">FORCE DEMO TRIGGER</button>
+    <button id="panelRestore" class="secondary-btn full-btn">RESTORE DEMO DATA</button>
+    <button id="fullscreenButton" class="secondary-btn full-btn">ENTER FULL SCREEN ⛶</button>
+    <button id="panelRestart" class="ghost-btn full-btn">RESTART FROM BEGINNING</button>
+    <div class="panel-hint">Keyboard: P = controls · ← / → = scenes · F = fullscreen · Esc = close panel</div>
+  </aside>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+  <script src="js/simulation.js"></script>
+</body>
+</html>

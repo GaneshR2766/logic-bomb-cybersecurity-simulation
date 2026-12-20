@@ -1,0 +1,15 @@
+{
+  "incident_id": "NX-2049",
+  "classification": "Insider threat / logic bomb",
+  "trigger_conditions": [
+    "Employee termination flag",
+    "Manager login event"
+  ],
+  "simulated_effects": [
+    "Manager demo session locked",
+    "Fictional shared records marked unavailable",
+    "Operations status degraded"
+  ],
+  "recovery": "Restore original in-memory demo dataset",
+  "safety": "No real accounts, authentication services, network resources or device files are accessed."
+}

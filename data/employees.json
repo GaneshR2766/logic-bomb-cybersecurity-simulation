@@ -1,0 +1,14 @@
+[
+  {
+    "employee_id": "NX-1042",
+    "name": "Alex Morgan",
+    "department": "IT Support",
+    "status": "Active (story start)"
+  },
+  {
+    "employee_id": "NX-0007",
+    "name": "Richard Hayes",
+    "department": "IT Management",
+    "status": "Active"
+  }
+]

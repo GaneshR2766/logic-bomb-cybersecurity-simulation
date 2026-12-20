@@ -1,0 +1,20 @@
+{
+  "company": "NEXORA TECHNOLOGIES",
+  "case_id": "NX-2049",
+  "environment": "Fictional browser-only training simulation",
+  "characters": [
+    {
+      "name": "Alex Morgan",
+      "employee_id": "NX-1042",
+      "role": "Junior IT Employee",
+      "access": "Limited IT"
+    },
+    {
+      "name": "Richard Hayes",
+      "employee_id": "NX-0007",
+      "role": "IT Manager",
+      "access": "Manager"
+    }
+  ],
+  "notice": "All identities and events are fictional."
+}
